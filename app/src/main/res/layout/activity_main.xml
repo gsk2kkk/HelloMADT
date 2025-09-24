@@ -19,6 +19,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="48dp" />
 
+    <!-- First Button: change text -->
     <Button
         android:id="@+id/btnChangeText"
         android:layout_width="0dp"
@@ -28,6 +29,18 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="24dp"
+        android:layout_marginHorizontal="24dp" />
+
+    <!-- Second Button: change text color -->
+    <Button
+        android:id="@+id/btnChangeColor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Change Text Color"
+        app:layout_constraintTop_toBottomOf="@id/btnChangeText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"
         android:layout_marginHorizontal="24dp" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>
