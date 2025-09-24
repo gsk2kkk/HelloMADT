@@ -49,4 +49,6 @@ class MainActivity : AppCompatActivity() {
             isBgPrimary = !isBgPrimary
         }
     }
+    // Code for revert
+
 }
